@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Emperatriz, Sol Tiferet & Ari Hilton | Tarot, rituales y cursos online</title>
+<meta name="description" content="Tarot diario por signo, lecturas, rituales, cursos y la Biblioteca Oculta. Consultas online por WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Federo&family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Montserrat:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+/* ============ COLORES Y FUENTES (cambiá acá) ============ */
+:root{
+  --bg:#09090b;
+  --bg2:#111014;
+  --gold:#c9a45c;
+  --gold2:#f1dca0;
+  --goldG:linear-gradient(160deg,#f6e3ae 0%,#d9b46c 45%,#b48a42 100%);
+  --goldT:linear-gradient(180deg,#f8e7b6 0%,#d6b06a 55%,#a77d38 100%);
+  --navy:#101c45;
+  --plum:#2a0d3c;
+  --plum2:#3d1656;
+  --text:#ece7df;
+  --muted:#a39d93;
+  --wa:#25d366;
+  --head:'Federo','Cinzel',Georgia,serif;
+  --deco:'Cinzel Decorative','Cinzel',Georgia,serif;
+  --sans:'Montserrat',system-ui,-apple-system,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--sans);font-weight:300;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.gt{background:var(--goldT);-webkit-background-clip:text;background-clip:text;color:transparent}
+h2.h{font-family:var(--head);font-weight:400;font-size:clamp(34px,5.4vw,60px);letter-spacing:2px;text-transform:uppercase;line-height:1.05;text-align:center}
+.sub{color:var(--muted);text-align:center;max-width:560px;margin:14px auto 0;font-size:14.5px}
+section{padding:90px 0;position:relative}
+
+/* Estrellitas doradas */
+.twk{position:absolute;width:10px;height:10px;pointer-events:none;background:var(--gold2);clip-path:polygon(50% 0,60% 40%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 40%);opacity:.7;animation:tw 3s ease-in-out infinite}
+@keyframes tw{50%{opacity:.15;transform:scale(.6)}}
+
+/* Header */
+header{position:fixed;top:0;left:0;right:0;z-index:50;transition:.3s}
+header.solid{background:#09090bee;backdrop-filter:blur(10px);border-bottom:1px solid #c9a45c22}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-family:var(--head);font-size:18px;letter-spacing:3px;text-transform:uppercase}
+.links{display:flex;gap:24px;font-family:var(--head);font-size:14px;letter-spacing:2px;text-transform:uppercase}
+.links a{color:var(--muted);transition:.2s}
+.links a:hover{color:var(--gold2)}
+.burger{display:none;background:none;border:0;color:var(--gold2);font-size:26px;cursor:pointer}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 30px;border-radius:6px;font-family:var(--head);font-size:15px;letter-spacing:2px;text-transform:uppercase;cursor:pointer;border:0;transition:.25s}
+.btn-gold{background:var(--goldG);color:#1b1206;box-shadow:inset 0 -3px 0 #8a652855,0 8px 26px #c9a45c2e}
+.btn-gold:hover{transform:translateY(-2px);box-shadow:inset 0 -3px 0 #8a652855,0 12px 34px #c9a45c55}
+.btn-line{background:transparent;color:var(--gold2);border:1px solid var(--gold)}
+.btn-line:hover{background:#c9a45c18}
+.btn-wa{background:var(--wa);color:#05210f;font-family:var(--sans);text-transform:none;letter-spacing:.3px;font-size:14px;font-weight:500;padding:11px 16px}
+.btn-wa:hover{filter:brightness(1.08)}
+.ico{width:17px;height:17px;flex:none}
+
+/* ============ TAROT DIARIO ============ */
+.hero{padding:120px 0 40px;text-align:center;background:radial-gradient(900px 420px at 50% -80px,#5b4a2a88,transparent 70%),radial-gradient(500px 300px at 0 0,#3a3020aa,transparent),radial-gradient(500px 300px at 100% 0,#3a3020aa,transparent)}
+.hero .kick{font-family:var(--head);letter-spacing:5px;font-size:13px;color:var(--gold);text-transform:uppercase}
+.hero h1{font-family:var(--head);font-weight:400;font-size:clamp(40px,7.5vw,82px);letter-spacing:3px;text-transform:uppercase;line-height:1;margin:12px 0 16px}
+.hero p{color:var(--muted);max-width:560px;margin:0 auto;font-size:14.5px}
+.signs{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;max-width:760px;margin:40px auto 0}
+.sign{aspect-ratio:1;border:0;border-radius:12px;background:var(--goldG);color:#1b1206;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;box-shadow:inset 0 -4px 0 #8a652855,0 10px 24px #0008;transition:.25s}
+.sign b{font-size:clamp(26px,3.6vw,38px);font-weight:400;line-height:1;font-family:'Segoe UI Symbol','Noto Sans Symbols 2','Apple Symbols',serif}
+.sign span{font-family:var(--head);font-size:clamp(11px,1.4vw,14px);letter-spacing:1px;text-transform:uppercase}
+.sign:hover{transform:translateY(-4px)}
+.sign.on{outline:2px solid var(--gold2);outline-offset:4px;transform:translateY(-4px);filter:brightness(1.08)}
+.picked{margin-top:22px;font-family:var(--head);letter-spacing:2px;color:var(--gold2);min-height:24px;text-transform:uppercase;font-size:14px}
+
+/* Mazo */
+.deck-sec{padding-top:40px}
+.deck{display:flex;justify-content:center;align-items:center;height:330px;margin-top:34px;perspective:1200px}
+.back{position:relative;flex:none;width:150px;aspect-ratio:9/15;border-radius:10px;cursor:pointer;transition:transform .35s,filter .35s;margin:0 -26px;box-shadow:0 16px 40px #000c;border:0;padding:0;background:none}
+.back svg{width:100%;height:100%;display:block;border-radius:10px}
+.back:nth-child(1),.back:nth-child(7){transform:scale(.72);filter:brightness(.55)}
+.back:nth-child(2),.back:nth-child(6){transform:scale(.82);filter:brightness(.7)}
+.back:nth-child(3),.back:nth-child(5){transform:scale(.92);filter:brightness(.85)}
+.back:nth-child(4){transform:scale(1.05);z-index:5}
+.back:nth-child(3),.back:nth-child(5){z-index:4}.back:nth-child(2),.back:nth-child(6){z-index:3}
+.back:hover{transform:translateY(-18px) scale(1.06)!important;filter:none!important;z-index:9}
+.deck-cta{text-align:center;margin-top:30px}
+
+/* Resultado */
+.result{display:none;max-width:820px;margin:50px auto 0;grid-template-columns:240px 1fr;gap:40px;align-items:center;background:linear-gradient(160deg,#16151b,#0d0c10);border:1px solid #c9a45c44;border-radius:14px;padding:34px}
+.result.show{display:grid;animation:up .7s ease}
+@keyframes up{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
+.flip{width:100%;aspect-ratio:9/15;perspective:1000px}
+.flip-in{position:relative;width:100%;height:100%;transition:transform 1s cubic-bezier(.3,1.4,.5,1);transform-style:preserve-3d}
+.flip.go .flip-in{transform:rotateY(180deg)}
+.face,.flip .bk{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;overflow:hidden}
+.flip .bk svg{width:100%;height:100%}
+.face{transform:rotateY(180deg);background:linear-gradient(170deg,#fbf1dc,#ead7ae);border:6px solid #f7ecd2;box-shadow:inset 0 0 0 1px #b08a4a;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:14px 10px;color:#4a3214;text-align:center}
+.face .rn{font-family:var(--head);font-size:18px}
+.face svg{width:78%;opacity:.9}
+.face .nm{font-family:var(--head);font-size:15px;letter-spacing:1.5px;text-transform:uppercase;border-top:1px solid #b08a4a;padding-top:6px;width:100%}
+.result h3{font-family:var(--head);font-weight:400;font-size:clamp(28px,4vw,40px);letter-spacing:1px;text-transform:uppercase;line-height:1.1}
+.result .for{font-size:12px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+.result p{color:var(--muted);margin:12px 0 22px}
+.result .row{display:flex;gap:12px;flex-wrap:wrap}
+
+/* ============ QUIÉNES SOMOS ============ */
+.who{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.who h2.h{text-align:left}
+.who p{color:var(--muted);margin-top:16px;font-style:italic}
+.portraits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pt{position:relative;aspect-ratio:3/4.4;border-radius:10px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#c9a45c33,transparent 60%),linear-gradient(170deg,#3a1d2a,#111);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:14px;text-align:center;cursor:pointer;transition:.3s;border:1px solid #c9a45c44}
+.pt:hover{transform:translateY(-5px);border-color:var(--gold)}
+.pt img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pt .sym{position:absolute;top:30%;left:50%;transform:translate(-50%,-50%);font-size:54px;color:var(--gold2);opacity:.85}
+.pt .lbl{position:relative;z-index:1;background:linear-gradient(transparent,#000c);margin:-14px;padding:40px 10px 14px;width:calc(100% + 28px)}
+.pt .lbl b{display:block;font-family:var(--head);font-weight:400;font-size:17px;letter-spacing:1px;text-transform:uppercase;color:var(--gold2)}
+.pt .lbl span{font-size:11.5px;color:#d9d2c6}
+.pt:nth-child(1){background:radial-gradient(circle at 50% 35%,#c9a45c33,transparent 60%),linear-gradient(170deg,#4a1b2a,#111)}
+.pt:nth-child(2){background:radial-gradient(circle at 50% 35%,#c9a45c33,transparent 60%),linear-gradient(170deg,#132650,#111)}
+.pt:nth-child(3){background:radial-gradient(circle at 50% 35%,#c9a45c33,transparent 60%),linear-gradient(170deg,#3d1656,#111)}
+
+/* ============ CARTAS (solo en Consultas de tarot) ============ */
+.fan{display:flex;justify-content:center;align-items:center;padding:30px 0 40px;margin-top:30px}
+.tcard{position:relative;width:260px;min-height:420px;background:#060609;border-radius:14px;padding:10px;box-shadow:0 18px 50px #000a;transition:.35s;display:flex}
+.tcard-in{flex:1;border:1px solid var(--gold);border-radius:8px;padding:34px 16px 0;display:flex;flex-direction:column;align-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(240px 200px at 50% 38%,#101c4555,transparent)}
+.tcard .num{font-family:var(--head);color:var(--gold2);font-size:13px;position:absolute;top:8px;left:50%;transform:translateX(-50%)}
+.tcard .art{position:absolute;top:44px;left:50%;transform:translateX(-50%);width:70%;opacity:.25}
+.tcard .w{position:relative;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#9fb3e6;margin-bottom:8px}
+.tcard h4{position:relative;font-family:var(--head);font-weight:400;font-size:22px;text-transform:uppercase;line-height:1.15;letter-spacing:1px;margin-bottom:8px}
+.tcard .d{position:relative;font-size:12.5px;color:var(--muted)}
+.tcard .pr{position:relative;margin-top:auto;font-family:var(--head);font-size:26px}
+.tcard .more{position:relative;display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--gold2);border-bottom:1px solid var(--gold);margin:10px 0 16px}
+.tcard .ft{align-self:stretch;margin:0 -16px;border-top:1px solid var(--gold);padding:9px 6px;font-family:var(--head);font-size:12px;letter-spacing:3px;color:var(--gold2)}
+.fan .tcard:nth-child(1){transform:rotate(-11deg) translate(34px,26px)}
+.fan .tcard:nth-child(2){z-index:2;width:280px;min-height:450px}
+.fan .tcard:nth-child(3){transform:rotate(11deg) translate(-34px,26px)}
+.fan .tcard:hover{transform:translateY(-10px);z-index:3}
+
+/* ============ CATÁLOGO ============ */
+.filters{display:flex;flex-direction:column;gap:14px;align-items:center;margin:34px 0}
+.tabs,.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.tab{padding:9px 20px;border-radius:6px;border:1px solid #c9a45c66;background:transparent;color:var(--muted);font-family:var(--head);letter-spacing:2px;font-size:14px;text-transform:uppercase;cursor:pointer}
+.tab.on{background:var(--goldG);color:#1b1206;border-color:transparent}
+.chip{padding:6px 15px;border-radius:30px;border:1px solid #ffffff22;background:#ffffff08;color:var(--muted);font-size:12.5px;cursor:pointer}
+.chip.on{border-color:var(--gold);color:var(--gold2)}
+.search{width:100%;max-width:380px;padding:10px 4px;border:0;border-bottom:1px solid var(--gold);background:transparent;color:var(--text);font-family:var(--sans);font-size:14px;outline:none;text-align:center}
+.cat-title{font-family:var(--head);font-weight:400;font-size:clamp(26px,3.4vw,34px);letter-spacing:2px;text-transform:uppercase;text-align:center;margin:50px 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.scard{position:relative;background:linear-gradient(170deg,#17161c,#0e0d11);border:1px solid #c9a45c33;border-radius:12px;padding:24px 22px 20px;display:flex;flex-direction:column;transition:.3s}
+.scard::before{content:"";position:absolute;top:0;left:22px;right:22px;height:2px;background:var(--goldG)}
+.scard:hover{border-color:#c9a45c88;transform:translateY(-4px)}
+.scard .w{font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:#9fb3e6;margin-bottom:8px}
+.scard h4{font-family:var(--head);font-weight:400;font-size:20px;letter-spacing:.5px;line-height:1.25;margin-bottom:8px}
+.scard .d{color:var(--muted);font-size:13.5px;margin-bottom:16px;flex:1}
+.scard .pr{font-family:var(--head);font-size:25px;margin-bottom:14px}
+.scard .pr s,.course .pr s{font-size:15px;color:#7b756b;margin-left:8px}
+.scard .off{position:absolute;top:16px;right:16px;background:var(--goldG);color:#1b1206;font-family:var(--head);font-size:13px;padding:2px 10px;border-radius:4px}
+.empty{text-align:center;color:var(--muted);padding:40px}
+
+/* ============ BIBLIOTECA OCULTA (estilo violeta) ============ */
+.lib{background:
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' fill='none' stroke='%23ffffff' stroke-opacity='.05'%3E%3Cpath d='M60 10c14 18 14 32 0 50c-14-18-14-32 0-50zM60 60c14 18 14 32 0 50c-14-18-14-32 0-50zM10 60c18-14 32-14 50 0c-18 14-32 14-50 0zM60 60c18-14 32-14 50 0c-18 14-32 14-50 0z'/%3E%3Ccircle cx='60' cy='60' r='6'/%3E%3C/svg%3E"),
+  radial-gradient(800px 400px at 50% 0,#5a2380,transparent 70%),var(--plum);padding:100px 0}
+.lib-head{text-align:center}
+.lib-head h2{font-family:var(--deco);font-weight:400;font-size:clamp(38px,6vw,68px);line-height:1.05;color:#fff;text-shadow:0 4px 30px #000a}
+.lib-head .by{font-family:var(--head);letter-spacing:5px;color:var(--gold2);margin-top:12px;text-transform:uppercase;font-size:14px}
+.feat{display:grid;grid-template-columns:300px 1fr;gap:50px;align-items:center;margin-top:60px;background:#0b070dcc;border-radius:10px;padding:40px;box-shadow:0 30px 80px #0009}
+.frame{position:relative;padding:14px}
+.frame::before,.frame::after{content:"";position:absolute;inset:0;border:2px solid var(--gold);border-radius:2px}
+.frame::after{transform:rotate(4deg);inset:6px -6px -6px 6px}
+.cover{position:relative;z-index:1;aspect-ratio:2/3;background:radial-gradient(circle at 50% 40%,#5a238088,transparent 60%),linear-gradient(170deg,#1c0b29,#07040a);display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:24px 16px;text-align:center;box-shadow:0 20px 50px #000c}
+.cover img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.cover .t{font-family:var(--deco);font-size:28px;line-height:1.05;position:relative}
+.cover svg{width:60%;position:relative}
+.cover .a{font-family:var(--head);letter-spacing:4px;font-size:13px;color:var(--gold2);position:relative}
+.feat h3{font-family:var(--deco);font-weight:400;font-size:clamp(22px,3vw,30px);line-height:1.2;text-transform:uppercase;text-align:center}
+.feat p{color:#cfc4d6;margin:16px 0;font-size:14px;text-align:justify}
+.feat .row{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.btn-plum{background:#7a4ea8;color:#fff;border:1px solid #b896db;font-size:13px;padding:10px 22px}
+.btn-plum:hover{background:#8c5fbb}
+.lib .grid{margin-top:40px}
+.lib .scard{background:linear-gradient(170deg,#2e1242,#160820);border-color:#b896db44}
+/* Velas */
+.candles{position:relative;margin-top:70px;border-radius:12px;overflow:hidden;background:radial-gradient(600px 200px at 50% 100%,#ffb34722,transparent),#0b070d;padding:50px 24px;text-align:center}
+.candles h3{font-family:var(--deco);font-weight:400;font-size:clamp(20px,2.8vw,28px);line-height:1.3;max-width:560px;margin:0 auto}
+.candles p{color:#cfc4d6;font-size:14px;margin:10px auto 22px;max-width:480px}
+.cs{position:absolute;bottom:0;display:flex;align-items:flex-end;gap:10px;opacity:.95}
+.cs.l{left:3%}.cs.r{right:3%}
+.cd{position:relative;width:22px;background:linear-gradient(90deg,#d8c8a8,#fff7e6 45%,#c9b591);border-radius:3px 3px 0 0}
+.cd::before{content:"";position:absolute;left:50%;top:-22px;width:10px;height:20px;transform:translateX(-50%);border-radius:50% 50% 50% 50%/60% 60% 40% 40%;background:radial-gradient(circle at 50% 70%,#fff 0,#ffd36b 35%,#ff8a1e 70%,transparent 72%);box-shadow:0 0 30px 10px #ffb34755;animation:fl 1.6s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translateX(-50%) scale(.9,1.08) rotate(3deg)}}
+
+/* ============ OTROS ============ */
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:22px;margin-top:40px}
+.course{border:1px solid var(--gold);border-radius:10px;padding:32px 28px;background:linear-gradient(170deg,#17161c,#0e0d11)}
+.course .w{font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:#9fb3e6}
+.course h3{font-family:var(--head);font-weight:400;font-size:26px;text-transform:uppercase;letter-spacing:1px;line-height:1.15;margin:6px 0 8px}
+.course p{color:var(--muted);font-size:14px}
+.course .pr{font-family:var(--head);font-size:28px;margin:14px 0 18px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:40px}
+.step{text-align:center;padding:26px 16px;border-radius:12px;border:1px solid #c9a45c33;background:var(--bg2)}
+.step .n{font-family:var(--head);font-size:34px}
+.step h4{font-family:var(--head);font-weight:400;font-size:20px;letter-spacing:1px;text-transform:uppercase;margin:4px 0}
+.step p{color:var(--muted);font-size:13.5px}
+.tt{display:grid;grid-template-columns:1fr 1fr;gap:22px;max-width:860px;margin:40px auto 0}
+.tt-card{border:1px solid #c9a45c55;border-radius:12px;padding:30px;text-align:center;background:linear-gradient(170deg,#17161c,#0e0d11)}
+.tt-card .av{width:84px;height:84px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:36px;color:#1b1206;background:var(--goldG)}
+.tt-card h3{font-family:var(--head);font-weight:400;font-size:24px;letter-spacing:1px;text-transform:uppercase}
+.tt-card .hd{color:var(--muted);margin:2px 0 10px}
+.tt-card p{color:var(--muted);font-size:14px;margin-bottom:18px}
+.faq{max-width:760px;margin:40px auto 0}
+details{border-bottom:1px solid #c9a45c44;padding:18px 4px}
+summary{cursor:pointer;font-family:var(--head);font-size:18px;letter-spacing:.5px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"✦";color:var(--gold);transition:.3s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);margin-top:10px;font-size:14.5px}
+.form{max-width:440px;margin:40px auto 0;display:flex;flex-direction:column;gap:24px}
+.form label{font-size:12px;letter-spacing:1px;color:var(--muted)}
+.form input,.form select,.form textarea{width:100%;background:transparent;border:0;border-bottom:1px solid var(--gold);color:var(--text);font-family:var(--sans);font-size:15px;padding:8px 2px;outline:none;resize:vertical}
+.form select option{background:var(--bg2)}
+.form .btn{align-self:center}
+footer{background:#050507;border-top:1px solid #c9a45c33;padding:44px 0 100px;color:var(--muted);font-size:14px;text-align:center}
+.social{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:16px 0}
+.social a{font-family:var(--head);font-size:13px;letter-spacing:2px;text-transform:uppercase}
+.social a:hover{color:var(--gold2)}
+.legal{font-size:12px;color:#7b756b;max-width:640px;margin:0 auto}
+.float-wa{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 24px #0008;animation:pulse 2.5s infinite}
+.float-wa svg{width:32px;height:32px}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 #25d36666}50%{box-shadow:0 0 0 14px #25d36600}}
+.reveal{opacity:0;transform:translateY(24px);transition:.9s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ============ CELULAR ============ */
+@media (max-width:860px){
+  .links{position:fixed;top:66px;left:0;right:0;flex-direction:column;background:var(--bg);padding:24px;gap:18px;border-bottom:1px solid #c9a45c33;transform:translateY(-140%);transition:.3s}
+  .links.open{transform:none}
+  .burger{display:block}
+  header{background:#09090bee}
+  section{padding:66px 0}
+  .signs{grid-template-columns:repeat(4,1fr);gap:10px}
+  .sign span{font-size:9.5px;letter-spacing:.3px}
+  .candles{padding-bottom:110px}
+  .deck{height:240px}
+  .back{width:104px;margin:0 -30px}
+  .result{grid-template-columns:1fr;text-align:center;padding:26px 22px;gap:24px}
+  .result .flip{max-width:200px;margin:0 auto}
+  .result .row{justify-content:center}
+  .who{grid-template-columns:1fr;gap:30px}
+  .who h2.h{text-align:center}
+  .fan{overflow-x:auto;justify-content:flex-start;scroll-snap-type:x mandatory;padding:20px 22px 30px;margin:20px -22px 0;gap:16px}
+  .fan .tcard,.fan .tcard:nth-child(n){transform:none!important;width:250px;min-height:410px;flex:none;scroll-snap-align:center}
+  .feat{grid-template-columns:1fr;padding:30px 22px;gap:30px}
+  .frame{max-width:240px;margin:0 auto}
+  .steps{grid-template-columns:1fr 1fr}
+  .tt{grid-template-columns:1fr}
+  .cs{transform:scale(.6);transform-origin:bottom}
+  .cs.l{left:-14px}.cs.r{right:-14px}
+}
+@media (max-width:480px){
+  .portraits{grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .pt .lbl b{font-size:13px}.pt .lbl span{display:none}.pt .sym{font-size:36px}
+  .steps{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap nav">
+    <a href="#inicio" class="logo gt">Emperatriz · Tiferet</a>
+    <nav class="links" id="links">
+      <a href="#inicio">Tarot diario</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#cursos">Cursos</a>
+      <a href="#biblioteca">Biblioteca</a>
+      <a href="#reservar">Reservar</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menú">☰</button>
+  </div>
+</header>
+
+<!-- ============ TAROT DIARIO POR SIGNO ============ -->
+<section class="hero" id="inicio">
+  <i class="twk" style="top:22%;left:8%"></i><i class="twk" style="top:30%;right:10%;animation-delay:-1s"></i><i class="twk" style="top:70%;left:14%;animation-delay:-2s"></i>
+  <div class="wrap">
+    <div class="kick">La Emperatriz · Sol Tiferet · Ari Hilton</div>
+    <h1 class="gt">Tarot diario<br>por signo</h1>
+    <p>Elegí tu signo, concentrate en tu pregunta y sacá tu carta del día del mazo. Si querés ir más profundo, pedí tu lectura completa por WhatsApp.</p>
+    <div class="signs" id="signs"></div>
+    <div class="picked" id="picked"></div>
+  </div>
+</section>
+
+<section class="deck-sec" id="mazo">
+  <i class="twk" style="top:10%;left:20%;animation-delay:-.5s"></i><i class="twk" style="bottom:20%;right:16%;animation-delay:-1.5s"></i>
+  <div class="wrap">
+    <h2 class="h gt">Elegí tu carta</h2>
+    <div class="deck" id="deck"></div>
+    <div class="deck-cta"><button class="btn btn-gold" id="draw">Sacar una carta 🂠</button></div>
+    <div class="result" id="result">
+      <div class="flip" id="flip"><div class="flip-in"><div class="bk" id="flipBack"></div><div class="face" id="face"></div></div></div>
+      <div>
+        <div class="for" id="rFor"></div>
+        <h3 class="gt" id="rName"></h3>
+        <p id="rText"></p>
+        <div class="row">
+          <a class="btn btn-gold" id="rWa" target="_blank" rel="noopener">Quiero mi lectura completa</a>
+          <button class="btn btn-line" id="again">Otra carta</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUIÉNES SOMOS ============ -->
+<section id="nosotros">
+  <i class="twk" style="top:12%;right:30%"></i>
+  <div class="wrap who">
+    <div class="reveal">
+      <h2 class="h gt">¿Quiénes<br>somos?</h2>
+      <p>Somos tres guías que comparten un mismo camino: acompañarte a entender lo que estás viviendo a través del tarot, los rituales y el estudio de lo oculto.</p>
+      <p><b style="color:var(--gold2);font-style:normal">La Emperatriz</b> trabaja con tarot egipcio y rituales para el amor, la prosperidad y la protección. <b style="color:var(--gold2);font-style:normal">Sol Tiferet</b> enseña tarot Rider-Waite y alta magia, y hace lives para responder tus preguntas en vivo. <b style="color:var(--gold2);font-style:normal">Ari Hilton</b> está a cargo de la Biblioteca Oculta, con libros y material de estudio esotérico.</p>
+    </div>
+    <div class="portraits reveal" id="portraits"></div>
+  </div>
+</section>
+
+<!-- ============ CONSULTAS DE TAROT (cartas) ============ -->
+<section id="consultas">
+  <div class="wrap">
+    <h2 class="h gt reveal">Consultas de tarot</h2>
+    <div class="fan" id="fan"></div>
+  </div>
+</section>
+
+<!-- ============ CATÁLOGO ============ -->
+<section id="servicios">
+  <div class="wrap">
+    <h2 class="h gt reveal">Servicios y precios</h2>
+    <p class="sub">Tocá “Consultar” y te llega la consulta armada por WhatsApp.</p>
+    <div class="filters">
+      <div class="tabs" id="tabs"></div>
+      <div class="chips" id="chips"></div>
+      <input class="search" id="search" type="search" placeholder="Buscar: amor, dinero, protección…">
+    </div>
+    <div id="catalog"></div>
+  </div>
+</section>
+
+<!-- ============ CURSOS ============ -->
+<section id="cursos">
+  <div class="wrap">
+    <h2 class="h gt reveal">Cursos y talleres</h2>
+    <p class="sub">Aprendé a leer las cartas y a trabajar con tu propia energía.</p>
+    <div class="courses" id="courses"></div>
+  </div>
+</section>
+
+<!-- ============ BIBLIOTECA OCULTA ============ -->
+<section class="lib" id="biblioteca">
+  <div class="wrap">
+    <div class="lib-head reveal">
+      <h2>Biblioteca<br>Oculta</h2>
+      <div class="by">por Ari Hilton</div>
+    </div>
+    <div class="feat reveal">
+      <div class="frame">
+        <div class="cover" id="cover">
+          <div class="t gt">Biblioteca<br>Oculta</div>
+          <svg viewBox="0 0 120 120" fill="none" stroke="#f1dca0" stroke-width="1.2"><circle cx="60" cy="60" r="50"/><path d="M60 14l11 32h34l-27 20 10 32-28-20-28 20 10-32-27-20h34z"/><circle cx="60" cy="60" r="14"/></svg>
+          <div class="a">ARI HILTON</div>
+        </div>
+      </div>
+      <div>
+        <h3 class="gt">Lo que no se enseña en todos lados</h3>
+        <p>La Biblioteca Oculta reúne libros, manuales y material de estudio sobre tarot, magia, alquimia y esoterismo. Material pensado para quienes quieren ir más allá de lo básico y estudiar a su propio ritmo, con contenido curado y diseñado por Ari Hilton.</p>
+        <p>Escribinos para conocer los títulos disponibles, los formatos (digital o impreso) y los próximos lanzamientos.</p>
+        <div class="row">
+          <a class="btn btn-gold" id="libWa" target="_blank" rel="noopener">Consultar títulos</a>
+          <a class="btn btn-plum" href="#novedades">Recibir novedades</a>
+        </div>
+      </div>
+    </div>
+    <div id="libGrid"></div>
+
+    <div class="candles reveal" id="novedades">
+      <div class="cs l"><span class="cd" style="height:90px"></span><span class="cd" style="height:60px"></span><span class="cd" style="height:120px"></span></div>
+      <div class="cs r"><span class="cd" style="height:110px"></span><span class="cd" style="height:70px"></span><span class="cd" style="height:95px"></span></div>
+      <h3 class="gt">Enterate primero de los nuevos libros y lanzamientos</h3>
+      <p>Mandanos un mensaje y te sumamos a la lista de novedades de la Biblioteca Oculta.</p>
+      <a class="btn btn-gold" id="newsWa" target="_blank" rel="noopener">Quiero las novedades</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CÓMO FUNCIONA ============ -->
+<section id="como">
+  <div class="wrap">
+    <h2 class="h gt reveal">Cómo funciona</h2>
+    <div class="steps">
+      <div class="step reveal"><div class="n gt">I</div><h4>Elegí</h4><p>Mirá el catálogo y elegí el servicio que resuena con vos.</p></div>
+      <div class="step reveal"><div class="n gt">II</div><h4>Escribinos</h4><p>Tocá el botón de WhatsApp: el mensaje ya va armado.</p></div>
+      <div class="step reveal"><div class="n gt">III</div><h4>Coordinamos</h4><p>Resolvemos tus dudas y acordamos el pago.</p></div>
+      <div class="step reveal"><div class="n gt">IV</div><h4>Recibís</h4><p>Tu lectura, ritual o clase, todo 100% online.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TIKTOK ============ -->
+<section id="tiktok">
+  <div class="wrap">
+    <h2 class="h gt reveal">Seguinos en TikTok</h2>
+    <p class="sub">Lives de tarot, preguntas en vivo, rituales y mensajes del día.</p>
+    <div class="tt" id="tt"></div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section id="faq">
+  <div class="wrap">
+    <h2 class="h gt reveal">Preguntas frecuentes</h2>
+    <div class="faq">
+      <details><summary>¿Los servicios son presenciales?</summary><p>No, todo es online. Las lecturas, rituales y clases se coordinan por WhatsApp y se realizan a distancia.</p></details>
+      <details><summary>¿Cómo se paga?</summary><p>Cuando nos escribís te pasamos los medios de pago disponibles (transferencia, Mercado Pago, etc.).</p></details>
+      <details><summary>¿Los precios están en pesos?</summary><p>Sí, todos los precios están en pesos argentinos. Si estás en otro país, consultanos el valor en tu moneda.</p></details>
+      <details><summary>¿Puedo pedir un trabajo personalizado?</summary><p>Sí. Contanos tu situación por WhatsApp y te armamos una propuesta a medida.</p></details>
+      <details><summary>¿La carta del día reemplaza una lectura?</summary><p>No, es un mensaje breve para inspirarte. Para una respuesta sobre tu situación, pedí una lectura completa.</p></details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FORMULARIO ============ -->
+<section id="reservar">
+  <div class="wrap">
+    <h2 class="h gt reveal">Dejá tu consulta</h2>
+    <p class="sub">Completá tus datos y se abre WhatsApp con tu mensaje listo para enviar.</p>
+    <form class="form" id="form">
+      <div><label>Nombre</label><input name="nombre" required></div>
+      <div><label>Con quién querés consultar</label>
+        <select name="marca"><option>La Emperatriz</option><option>Sol Tiferet</option><option>Ari Hilton</option></select></div>
+      <div><label>Servicio</label><select name="servicio" id="fServ"></select></div>
+      <div><label>Tu consulta (opcional)</label><textarea name="msg" rows="2"></textarea></div>
+      <button class="btn btn-gold" type="submit">Enviar por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="logo gt">Emperatriz · Tiferet · Hilton</div>
+    <div class="social" id="social"></div>
+    <p class="legal">© <span id="year"></span> La Emperatriz, Sol Tiferet & Ari Hilton. Precios en pesos argentinos, sujetos a cambios. Los servicios esotéricos no reemplazan el asesoramiento médico, psicológico, legal ni financiero.</p>
+  </div>
+</footer>
+
+<a href="#" class="float-wa js-wa-general" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#05210f"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.4 9.8 10.1 5.2 16 5.2s10.6 4.6 10.6 10.4S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.4c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<script>
+/* =====================================================================
+   1) CONFIGURACIÓN  ← EDITÁ ACÁ
+   Números de WhatsApp: código de país + área + número, SIN +, espacios ni 15.
+   ===================================================================== */
+const CONFIG = {
+  whatsapp: {
+    "La Emperatriz": "5493518502521",
+    "Sol Tiferet":   "5493517066664",
+    "Ari Hilton":    ""               // ← FALTA: poné acá el número de Ari Hilton
+  },
+  general: "La Emperatriz",             // qué número usa el botón flotante
+  redes: {
+    instagram: "",   // ej: "https://instagram.com/tu_usuario"
+    tiktok: "https://www.tiktok.com/@tiferet.live",          // Sol Tiferet
+    tiktok2: "https://www.tiktok.com/@la.emperatriz77",     // La Emperatriz
+    facebook: ""
+  }
+};
+
+/* =====================================================================
+   2) CATÁLOGO  ← para agregar, sacar o cambiar precios, editá esta lista.
+   old = precio anterior (dejalo en null si no hay descuento)
+   ===================================================================== */
+const PRODUCTOS = [
+  // ---------- LA EMPERATRIZ ----------
+  {b:"La Emperatriz", c:"Tarot", n:"Lectura de Tarot Egipcio", d:"Sesión personalizada de lectura de tarot egipcio.", p:40000, old:null},
+  {b:"La Emperatriz", c:"Cursos y talleres", n:"Taller de 3 Rituales + 3 Tips Secretos", d:"Capacitación práctica y personalizada.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Cursos y talleres", n:"Taller de 5 Rituales + 5 Tips Secretos", d:"Formación completa e intensiva.", p:250000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Endulzamiento", d:"Si sentís que estás con esa persona pero algo cambió.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Autoendulzamiento (Magnetismo Personal y Amor Propio)", d:"Ideal para volver a brillar y elevar tu energía.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Endulzamiento de Vínculo", d:"Ideal para acercar vínculos distanciados.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Retorno de Pareja", d:"Trabajo fuerte y enfocado.", p:250000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Ritual para Concretar Casamiento", d:"Trabajo ceremonial de alta vibración.", p:350000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Dominio y Amansamiento del Orgullo", d:"Ideal para casos donde el orgullo se interpone.", p:250000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Desbloqueo de Comunicación (Que me busque)", d:"Ideal para casos de distanciamiento.", p:200000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Alejamiento de Terceros (Corte de interferencias)", d:"Ideal cuando hay una tercera persona.", p:200000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Abrecaminos en el Amor", d:"Potente ritual de apertura energética.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Conseguir Novio, Relación Estable", d:"Trabajo específico de atracción.", p:200000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Encendido de Pasión y Deseo", d:"Ideal para parejas que cayeron en la rutina.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Amor y vínculos", n:"Otros Trabajos de Amor Personalizado", d:"Servicio exclusivo diseñado a medida.", p:350000, old:null},
+  {b:"La Emperatriz", c:"Dinero, ventas y trabajo", n:"Venta de Inmueble", d:"Alta efectividad comercial.", p:200000, old:null},
+  {b:"La Emperatriz", c:"Dinero, ventas y trabajo", n:"La Llave de la Prosperidad y la Fortuna", d:"Ideal para atraer oportunidades financieras.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Dinero, ventas y trabajo", n:"Abrecaminos para el Dinero y los Negocios", d:"Activación próspera y abundancia.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Dinero, ventas y trabajo", n:"Conseguir Empleo, Apertura Laboral, Éxito en Entrevistas", d:"Ritual específico para abrir caminos laborales.", p:100000, old:null},
+  {b:"La Emperatriz", c:"Dinero, ventas y trabajo", n:"Venta de Auto, Moto, Artículos", d:"Ritual de fluidez material.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Limpieza y protección", n:"Destrabe y Limpieza Profunda / Tumba Trabajos", d:"Ideal si sentís envidia encima.", p:250000, old:null},
+  {b:"La Emperatriz", c:"Limpieza y protección", n:"Corte de Lazos y Liberación", d:"Ideal si sentís que arrastrás energía de otros.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Limpieza y protección", n:"Callabocas (Frena Chismes y Silenciamiento)", d:"Ideal cuando hay terceros metiéndose.", p:200000, old:null},
+  {b:"La Emperatriz", c:"Limpieza y protección", n:"Escudo de Protección", d:"Ideal para blindarte energéticamente.", p:150000, old:null},
+  {b:"La Emperatriz", c:"Limpieza y protección", n:"Abrecaminos y Destrabe Total", d:"Ideal si sentís que, por más voluntad que pongas, nada avanza.", p:350000, old:null},
+  {b:"La Emperatriz", c:"Rituales especiales", n:"Ritual Fin de Año", d:"Trabajo exclusivo para cerrar el año y abrir el próximo.", p:150000, old:null},
+
+  // ---------- SOL TIFERET ----------
+  {b:"Sol Tiferet", c:"Cursos y talleres", n:"Curso de Tarot", d:"Curso “Tarot Rider-Waite Práctico”.", p:250000, old:null},
+  {b:"Sol Tiferet", c:"Cursos y talleres", n:"Curso Alta Magia Alquímica y Esotérica", d:"Programa oficial del curso.", p:250000, old:300000},
+  {b:"Sol Tiferet", c:"Tarot", n:"Consulta al Tarot – Sesión Completa", d:"Un espacio pensado para vos.", p:40000, old:null},
+  {b:"Sol Tiferet", c:"Tarot", n:"Pregunta al Tarot en Live (en vivo)", d:"Canalización, varillas y tarot.", p:10000, old:40000},
+  {b:"Sol Tiferet", c:"Tarot", n:"Tarot + Sanación Cuántica", d:"Una sesión que combina lectura y sanación energética.", p:55000, old:null},
+  {b:"Sol Tiferet", c:"Amor y vínculos", n:"Autoendulzamiento en Vivo (Live)", d:"Ritual en vivo.", p:85000, old:150000},
+  {b:"Sol Tiferet", c:"Amor y vínculos", n:"Autoendulzamiento", d:"La alquimia del amor propio.", p:100000, old:null},
+  {b:"Sol Tiferet", c:"Amor y vínculos", n:"Endulzamiento en la Pareja (ambos)", d:"Ritual de endulzamiento de pareja.", p:350000, old:null},
+  {b:"Sol Tiferet", c:"Rituales especiales", n:"Ritual Chamánico Ancestral", d:"Ritual Chamánico del Ajo Sagrado.", p:250000, old:null},
+  {b:"Sol Tiferet", c:"Limpieza y protección", n:"Corte de Lazos y Recuperación de Energía", d:"Ritual de corte de lazos.", p:150000, old:null},
+  {b:"Sol Tiferet", c:"Rituales especiales", n:"Empoderamiento y Brillo Personal", d:"Ritual de empoderamiento.", p:100000, old:150000}
+];
+
+
+/* =====================================================================
+   BIBLIOTECA OCULTA (Ari Hilton) ← agregá acá libros, manuales, PDFs, etc.
+   Ejemplo: {n:"Nombre del libro", d:"Descripción corta", p:25000, old:null},
+   Mientras esté vacía, se muestra un botón para consultar títulos.
+   ===================================================================== */
+const BIBLIOTECA = [
+];
+
+
+/* FOTOS de "¿Quiénes somos?": subí la foto a la carpeta y poné el nombre del archivo, ej: "emperatriz.jpg" */
+const GUIAS = [
+  {b:"La Emperatriz", sym:"♛", rol:"Tarot egipcio y rituales", foto:""},
+  {b:"Sol Tiferet",   sym:"☉", rol:"Tarot, alta magia y lives", foto:""},
+  {b:"Ari Hilton",    sym:"✦", rol:"Biblioteca Oculta",        foto:""}
+];
+/* Tapa del libro destacado de la Biblioteca (opcional): ej "tapa-libro.jpg" */
+const TAPA_BIBLIOTECA = "";
+
+/* Las 3 cartas de "Consultas de tarot" (nombre exacto del servicio) */
+const DESTACADOS = ["Lectura de Tarot Egipcio", "Tarot + Sanación Cuántica", "Consulta al Tarot – Sesión Completa"];
+
+/* Categorías del catálogo */
+const CATS = ["Tarot","Amor y vínculos","Dinero, ventas y trabajo","Limpieza y protección","Rituales especiales","Cursos y talleres"];
+
+/* Signos */
+const SIGNOS = [["Aries","♈"],["Tauro","♉"],["Géminis","♊"],["Cáncer","♋"],["Leo","♌"],["Virgo","♍"],["Libra","♎"],["Escorpio","♏"],["Sagitario","♐"],["Capricornio","♑"],["Acuario","♒"],["Piscis","♓"]];
+
+/* Arcanos mayores y su mensaje del día */
+const ARCANOS = [
+  ["0","El Loco","Un nuevo comienzo te está esperando. Animate a dar el primer paso aunque no tengas todo resuelto: la confianza abre el camino."],
+  ["I","El Mago","Tenés todas las herramientas que necesitás. Es un buen día para pasar de la idea a la acción."],
+  ["II","La Sacerdotisa","Escuchá tu intuición antes que el ruido de afuera. La respuesta que buscás ya la sentís."],
+  ["III","La Emperatriz","Energía de abundancia y creatividad. Cuidate, mimate y dejá que las cosas florezcan a su tiempo."],
+  ["IV","El Emperador","Hoy te favorece el orden. Poné límites claros y organizá tus prioridades."],
+  ["V","El Sumo Sacerdote","Un consejo sabio puede llegar hoy. Abrite a aprender de alguien con experiencia."],
+  ["VI","Los Enamorados","Una elección del corazón está frente a vos. Elegí desde lo que de verdad querés, no desde el miedo."],
+  ["VII","El Carro","Avanzá con determinación. Si mantenés el rumbo, vas a superar los obstáculos."],
+  ["VIII","La Fuerza","Tu poder está en la calma. Con paciencia y suavidad vas a lograr más que con presión."],
+  ["IX","El Ermitaño","Tomate un momento para vos. El silencio y la introspección te van a dar claridad."],
+  ["X","La Rueda de la Fortuna","Se mueve la energía: llegan cambios y oportunidades. Estate atenta a las señales."],
+  ["XI","La Justicia","Buscá el equilibrio y actuá con honestidad. Lo que sembraste vuelve a vos."],
+  ["XII","El Colgado","Pausa necesaria. Mirá la situación desde otro ángulo antes de decidir."],
+  ["XIII","La Muerte","Algo se cierra para que algo nuevo pueda nacer. Soltá lo que ya cumplió su ciclo."],
+  ["XIV","La Templanza","Día para la paciencia y el equilibrio. Combiná lo mejor de cada parte, sin extremos."],
+  ["XV","El Diablo","Revisá qué apegos o hábitos te están atando. Reconocerlos es el primer paso para liberarte."],
+  ["XVI","La Torre","Un cambio inesperado puede sacudir lo que creías firme, pero te deja más libre y más cerca de tu verdad."],
+  ["XVII","La Estrella","Esperanza y sanación. Confiá: estás en el camino correcto y lo mejor está por venir."],
+  ["XVIII","La Luna","No todo es lo que parece. Escuchá tus sueños y tu intuición antes de sacar conclusiones."],
+  ["XIX","El Sol","Alegría, éxito y claridad. Es tu momento de brillar y compartir tu luz."],
+  ["XX","El Juicio","Un llamado interno te invita a renacer. Escuchalo y animate a la nueva versión de vos."],
+  ["XXI","El Mundo","Se completa un ciclo con éxito. Celebrá lo logrado: viene una nueva etapa."]
+];
+
+/* =====================================================================
+   3) A PARTIR DE ACÁ NO HACE FALTA TOCAR NADA
+   ===================================================================== */
+const $ = s => document.querySelector(s);
+const fmt = n => "$" + n.toLocaleString("es-AR");
+const WA_SVG = '<svg class="ico" viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.4 9.8 10.1 5.2 16 5.2s10.6 4.6 10.6 10.4S21.9 26.1 16 26.1zm5.8-7.8c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1c-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1s0-.5.1-.6l.5-.6c.2-.2.2-.3.3-.5s0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4s-1.2 1.1-1.2 2.7 1.2 3.1 1.3 3.4c.2.2 2.3 3.5 5.6 4.9.8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>';
+const TT_SVG = '<svg class="ico" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.4v13.6a2.9 2.9 0 1 1-2-2.7V9.4a6.3 6.3 0 1 0 5.4 6.2V8.7a8.2 8.2 0 0 0 3.8 1.2V6.7z"/></svg>';
+function waLink(brand, text){
+  const num = CONFIG.whatsapp[brand] || CONFIG.whatsapp[CONFIG.general];
+  return "https://wa.me/" + num + "?text=" + encodeURIComponent(text);
+}
+
+/* Dorso de carta (azul y dorado) */
+const BACK = `<svg viewBox="0 0 90 150" xmlns="http://www.w3.org/2000/svg">
+ <defs><radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2a3f86"/><stop offset=".55" stop-color="#14235a"/><stop offset="1" stop-color="#070c24"/></radialGradient>
+ <linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3ae"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#8a6528"/></linearGradient></defs>
+ <rect width="90" height="150" rx="6" fill="#050817"/><rect x="3" y="3" width="84" height="144" rx="4" fill="url(#bg)" stroke="url(#gl)" stroke-width="1.2"/>
+ <rect x="7" y="7" width="76" height="136" rx="3" fill="none" stroke="url(#gl)" stroke-width=".5"/>
+ <g fill="#fff" opacity=".7"><circle cx="16" cy="22" r=".6"/><circle cx="70" cy="30" r=".5"/><circle cx="24" cy="120" r=".6"/><circle cx="66" cy="112" r=".6"/><circle cx="50" cy="20" r=".4"/><circle cx="20" cy="70" r=".4"/><circle cx="74" cy="84" r=".5"/></g>
+ <g fill="none" stroke="url(#gl)" stroke-width=".7"><circle cx="45" cy="75" r="26"/><circle cx="45" cy="75" r="20"/><circle cx="45" cy="75" r="9" fill="#e8c77d" fill-opacity=".25"/>
+ <path d="M45 43v-8M45 107v8M13 75h-6M77 75h6M22 52l-5-5M68 98l5 5M68 52l5-5M22 98l-5 5"/>
+ <path d="M45 55l3 14 14 6-14 6-3 14-3-14-14-6 14-6z" fill="url(#gl)" fill-opacity=".85"/></g>
+ <path d="M33 24a8 8 0 1 0 0 14a6.5 6.5 0 1 1 0-14z" fill="url(#gl)"/>
+ <circle cx="60" cy="128" r="4" fill="none" stroke="url(#gl)" stroke-width=".7"/><path d="M45 132l1.5 3 3 1.5-3 1.5-1.5 3-1.5-3-3-1.5 3-1.5z" fill="url(#gl)"/>
+</svg>`;
+const FACE_ART = `<svg viewBox="0 0 120 120" fill="none" stroke="#8a6528" stroke-width="1.4"><circle cx="60" cy="60" r="46"/><circle cx="60" cy="60" r="18"/><path d="M60 8v16M60 96v16M8 60h16M96 60h16M24 24l11 11M85 85l11 11M96 24L85 35M35 85L24 96"/><path d="M60 46l3 11 11 3-11 3-3 11-3-11-11-3 11-3z" fill="#8a6528"/></svg>`;
+
+/* --- Signos --- */
+let signo = "";
+$("#signs").innerHTML = SIGNOS.map(([n,s]) => `<button class="sign" data-sign="${n}"><b>${s}&#xFE0E;</b><span>${n}</span></button>`).join("");
+/* --- Mazo --- */
+$("#deck").innerHTML = Array.from({length:7},(_,i)=>`<button class="back" data-card="${i}" aria-label="Carta ${i+1}">${BACK}</button>`).join("");
+$("#flipBack").innerHTML = BACK;
+
+function hash(str){ let h=0; for(const c of str) h=(h*31+c.charCodeAt(0))>>>0; return h; }
+let extra = 0;
+function draw(i){
+  const today = new Date().toISOString().slice(0,10);
+  const k = hash(today + signo + i + "-" + extra) % ARCANOS.length;
+  const [rn,nm,tx] = ARCANOS[k];
+  $("#face").innerHTML = `<div class="rn">${rn}</div>${FACE_ART}<div class="nm">${nm}</div>`;
+  $("#rFor").textContent = signo ? `Tu carta del día · ${signo}` : "Tu carta del día";
+  $("#rName").textContent = nm;
+  $("#rText").textContent = tx;
+  $("#rWa").href = waLink(CONFIG.general, `Hola! ✨ ${signo?`Soy de ${signo} y `:""}hoy me salió ${nm} en la carta del día de la web. Quiero una lectura completa.`);
+  const r = $("#result"), f = $("#flip");
+  r.classList.add("show"); f.classList.remove("go");
+  setTimeout(()=>f.classList.add("go"), 350);
+  r.scrollIntoView({behavior:"smooth", block:"center"});
+}
+$("#draw").onclick = () => draw(Math.floor(Math.random()*7));
+$("#again").onclick = () => { extra++; draw(Math.floor(Math.random()*7)); };
+
+/* --- Quiénes somos --- */
+$("#portraits").innerHTML = GUIAS.map(g => `<a class="pt" href="${g.b==="Ari Hilton"?"#biblioteca":"#servicios"}" data-go="${g.b==="Ari Hilton"?"":g.b}">
+  ${g.foto?`<img src="${g.foto}" alt="${g.b}">`:`<span class="sym">${g.sym}</span>`}
+  <div class="lbl"><b>${g.b}</b><span>${g.rol}</span></div></a>`).join("");
+
+/* --- Cartas destacadas --- */
+function tcard(p){
+  const msg = `Hola ${p.b}! ✨ Vi en la web "${p.n}" (${fmt(p.p)}) y quiero más información.`;
+  return `<div class="tcard"><div class="tcard-in"><span class="num">II</span>
+    <svg class="art" viewBox="0 0 120 120" fill="none" stroke="#f1dca0" stroke-width="1.3"><path d="M70 20a40 40 0 1 0 0 80a32 32 0 1 1 0-80z"/><circle cx="60" cy="60" r="56" opacity=".5"/></svg>
+    <div class="w">${p.b}</div><h4 class="gt">${p.n}</h4><div class="d">${p.d}</div>
+    <div class="pr gt">${fmt(p.p)}</div>
+    <a class="more" target="_blank" rel="noopener" href="${waLink(p.b,msg)}">${WA_SVG} Consultar</a>
+    <div class="ft">LA SACERDOTISA</div></div></div>`;
+}
+$("#fan").innerHTML = DESTACADOS.map(n => PRODUCTOS.find(p=>p.n===n)).filter(Boolean).map(tcard).join("");
+
+/* --- Tarjetas del catálogo --- */
+function scard(p){
+  const off = p.old ? Math.round((1-p.p/p.old)*100) : 0;
+  const msg = `Hola ${p.b}! ✨ Vi en la web "${p.n}" (${fmt(p.p)}) y quiero más información.`;
+  return `<div class="scard">${off?`<span class="off">-${off}%</span>`:""}
+    <div class="w">${p.b}</div><h4>${p.n}</h4><div class="d">${p.d}</div>
+    <div class="pr gt">${fmt(p.p)}${p.old?`<s>${fmt(p.old)}</s>`:""}</div>
+    <a class="btn btn-wa" target="_blank" rel="noopener" href="${waLink(p.b,msg)}">${WA_SVG} Consultar</a></div>`;
+}
+let state = {brand:"Todas", cat:"Todas", q:""};
+function renderTabs(){
+  $("#tabs").innerHTML = ["Todas","La Emperatriz","Sol Tiferet"].map(b =>
+    `<button class="tab ${state.brand===b?'on':''}" data-b="${b}">${b}</button>`).join("");
+  const cats = ["Todas", ...CATS.filter(c => PRODUCTOS.some(p => p.c===c && (state.brand==="Todas"||p.b===state.brand)))];
+  if(!cats.includes(state.cat)) state.cat="Todas";
+  $("#chips").innerHTML = cats.map(c => `<button class="chip ${state.cat===c?'on':''}" data-c="${c}">${c}</button>`).join("");
+}
+function renderCatalog(){
+  const q = state.q.toLowerCase();
+  const list = PRODUCTOS.filter(p => (state.brand==="Todas"||p.b===state.brand) && (state.cat==="Todas"||p.c===state.cat) &&
+    (!q || (p.n+" "+p.d+" "+p.c).toLowerCase().includes(q)));
+  if(!list.length){ $("#catalog").innerHTML = `<p class="empty">No encontramos servicios con esa búsqueda. ¡Escribinos y te ayudamos!</p>`; return; }
+  $("#catalog").innerHTML = CATS.filter(c => list.some(p=>p.c===c)).map(c =>
+    `<h3 class="cat-title gt">${c}</h3><div class="grid">${list.filter(p=>p.c===c).map(scard).join("")}</div>`).join("");
+}
+function render(){ renderTabs(); renderCatalog(); }
+
+/* --- Cursos --- */
+$("#courses").innerHTML = PRODUCTOS.filter(p => p.c==="Cursos y talleres").map(p => {
+  const msg = `Hola ${p.b}! ✨ Quiero info sobre "${p.n}": programa, modalidad y fecha de inicio.`;
+  return `<div class="course reveal"><div class="w">${p.b}</div><h3 class="gt">${p.n}</h3><p>${p.d}</p>
+    <div class="pr gt">${fmt(p.p)}${p.old?`<s>${fmt(p.old)}</s>`:""}</div>
+    <a class="btn btn-gold" target="_blank" rel="noopener" href="${waLink(p.b,msg)}">Quiero inscribirme</a></div>`;
+}).join("");
+
+/* --- Biblioteca --- */
+if(TAPA_BIBLIOTECA) $("#cover").insertAdjacentHTML("afterbegin", `<img src="${TAPA_BIBLIOTECA}" alt="Biblioteca Oculta">`);
+$("#libWa").href = waLink("Ari Hilton","Hola Ari! ✨ Vi la Biblioteca Oculta en la web y quiero saber qué material tenés disponible.");
+$("#newsWa").href = waLink("Ari Hilton","Hola Ari! ✨ Quiero recibir las novedades de la Biblioteca Oculta.");
+if(BIBLIOTECA.length) $("#libGrid").innerHTML = `<div class="grid">${BIBLIOTECA.map(x => scard({...x, b:"Ari Hilton"})).join("")}</div>`;
+
+/* --- TikTok --- */
+$("#tt").innerHTML = [
+  {name:"La Emperatriz", url:CONFIG.redes.tiktok2, sym:"♛", txt:"Tarot egipcio, rituales y consejos para el amor, el dinero y la protección."},
+  {name:"Tiferet Live",  url:CONFIG.redes.tiktok,  sym:"☉", txt:"Lives de tarot para hacer tu pregunta en vivo y enterarte primero de las promos."}
+].filter(t=>t.url).map(t => { const h=t.url.split("@")[1].split(/[?/]/)[0];
+  return `<div class="tt-card reveal"><div class="av">${t.sym}</div><h3 class="gt">${t.name}</h3><div class="hd">@${h}</div><p>${t.txt}</p>
+  <a class="btn btn-line" href="https://www.tiktok.com/@${h}" target="_blank" rel="noopener">${TT_SVG} Ver perfil</a></div>`; }).join("");
+
+/* --- Formulario --- */
+function fillServ(){
+  const b = $("#form").marca.value;
+  $("#fServ").innerHTML = `<option value="">Todavía no sé / quiero que me orienten</option>` +
+    (b==="Ari Hilton" ? BIBLIOTECA.map(x=>`<option>${x.n}</option>`) : PRODUCTOS.filter(p=>p.b===b).map(p=>`<option>${p.n}</option>`)).join("");
+}
+$("#form").marca.onchange = fillServ; fillServ();
+$("#form").onsubmit = e => {
+  e.preventDefault();
+  const f = e.target, b = f.marca.value;
+  let t = `Hola ${b}! ✨ Soy ${f.nombre.value.trim()}.`;
+  t += f.servicio.value ? ` Me interesa: "${f.servicio.value}".` : ` Quiero hacer una consulta.`;
+  if(f.msg.value.trim()) t += `\n${f.msg.value.trim()}`;
+  window.open(waLink(b,t), "_blank");
+};
+
+/* --- Clicks --- */
+document.addEventListener("click", e => {
+  const t = e.target.closest("[data-b],[data-c],[data-go],[data-sign],[data-card]");
+  if(!t) return;
+  if(t.dataset.sign){ signo=t.dataset.sign; document.querySelectorAll(".sign").forEach(s=>s.classList.toggle("on",s===t));
+    $("#picked").textContent = `✦ ${signo} · ahora elegí una carta del mazo ✦`; $("#mazo").scrollIntoView({behavior:"smooth"}); }
+  if(t.dataset.card){ draw(+t.dataset.card); }
+  if(t.dataset.b){ state.brand=t.dataset.b; render(); }
+  if(t.dataset.c){ state.cat=t.dataset.c; render(); }
+  if(t.dataset.go){ state.brand=t.dataset.go; state.cat="Todas"; render(); }
+});
+$("#search").addEventListener("input", e => { state.q=e.target.value; renderCatalog(); });
+
+document.querySelectorAll(".js-wa-general").forEach(a => {
+  a.href = waLink(CONFIG.general, "Hola! ✨ Vi la página web y quiero hacer una consulta."); a.target="_blank"; a.rel="noopener"; });
+
+const R = CONFIG.redes, soc = [];
+if(R.instagram) soc.push(`<a href="${R.instagram}" target="_blank">Instagram</a>`);
+if(R.tiktok2) soc.push(`<a href="${R.tiktok2}" target="_blank">TikTok La Emperatriz</a>`);
+if(R.tiktok) soc.push(`<a href="${R.tiktok}" target="_blank">TikTok Sol Tiferet</a>`);
+if(R.facebook) soc.push(`<a href="${R.facebook}" target="_blank">Facebook</a>`);
+soc.push(`<a href="${waLink("La Emperatriz","Hola! ✨")}" target="_blank">WhatsApp La Emperatriz</a>`);
+soc.push(`<a href="${waLink("Sol Tiferet","Hola! ✨")}" target="_blank">WhatsApp Sol Tiferet</a>`);
+if(CONFIG.whatsapp["Ari Hilton"]) soc.push(`<a href="${waLink("Ari Hilton","Hola! ✨")}" target="_blank">WhatsApp Ari Hilton</a>`);
+$("#social").innerHTML = soc.join("");
+$("#year").textContent = new Date().getFullYear();
+
+$("#burger").onclick = () => $("#links").classList.toggle("open");
+document.querySelectorAll("#links a").forEach(a => a.onclick = () => $("#links").classList.remove("open"));
+addEventListener("scroll", () => $("#hdr").classList.toggle("solid", scrollY > 40));
+
+render();
+const io = new IntersectionObserver(es => es.forEach(x => { if(x.isIntersecting){ x.target.classList.add("in"); io.unobserve(x.target);} }), {threshold:.12});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+</script>
+</body>
+</html>
