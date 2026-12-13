@@ -97,9 +97,12 @@ header.solid{background:#09090bee;backdrop-filter:blur(10px);border-bottom:1px s
 .flip.go .flip-in{transform:rotateY(180deg)}
 .face,.flip .bk{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:10px;overflow:hidden}
 .flip .bk svg{width:100%;height:100%}
-.face{transform:rotateY(180deg);background:linear-gradient(170deg,#fbf1dc,#ead7ae);border:6px solid #f7ecd2;box-shadow:inset 0 0 0 1px #b08a4a;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:14px 10px;color:#4a3214;text-align:center}
+.face{transform:rotateY(180deg);background:linear-gradient(170deg,#fbf1dc,#ead7ae);border:6px solid #f7ecd2;box-shadow:inset 0 0 0 1px #b08a4a;overflow:hidden}
+.face .card-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit}
+.face .fallback{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:14px 10px;color:#4a3214;text-align:center}
+.face .fallback[hidden]{display:none}
 .face .rn{font-family:var(--head);font-size:18px}
-.face svg{width:78%;opacity:.9}
+.face .fallback svg{width:78%;opacity:.9}
 .face .nm{font-family:var(--head);font-size:15px;letter-spacing:1.5px;text-transform:uppercase;border-top:1px solid #b08a4a;padding-top:6px;width:100%}
 .result h3{font-family:var(--head);font-weight:400;font-size:clamp(28px,4vw,40px);letter-spacing:1px;text-transform:uppercase;line-height:1.1}
 .result .for{font-size:12px;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
@@ -556,6 +559,18 @@ const CATS = ["Tarot","Amor y vínculos","Dinero, ventas y trabajo","Limpieza y 
 /* Signos */
 const SIGNOS = [["Aries","♈"],["Tauro","♉"],["Géminis","♊"],["Cáncer","♋"],["Leo","♌"],["Virgo","♍"],["Libra","♎"],["Escorpio","♏"],["Sagitario","♐"],["Capricornio","♑"],["Acuario","♒"],["Piscis","♓"]];
 
+/* Imágenes públicas Rider-Waite, en el mismo orden que ARCANOS */
+const IMAGENES_ARCANOS = [
+  "RWS_Tarot_00_Fool.jpg", "RWS_Tarot_01_Magician.jpg", "RWS_Tarot_02_High_Priestess.jpg",
+  "RWS_Tarot_03_Empress.jpg", "RWS_Tarot_04_Emperor.jpg", "RWS_Tarot_05_Hierophant.jpg",
+  "RWS_Tarot_06_Lovers.jpg", "RWS_Tarot_07_Chariot.jpg", "RWS_Tarot_08_Strength.jpg",
+  "RWS_Tarot_09_Hermit.jpg", "RWS_Tarot_10_Wheel_of_Fortune.jpg", "RWS_Tarot_11_Justice.jpg",
+  "RWS_Tarot_12_Hanged_Man.jpg", "RWS_Tarot_13_Death.jpg", "RWS_Tarot_14_Temperance.jpg",
+  "RWS_Tarot_15_Devil.jpg", "RWS_Tarot_16_Tower.jpg", "RWS_Tarot_17_Star.jpg",
+  "RWS_Tarot_18_Moon.jpg", "RWS_Tarot_19_Sun.jpg", "RWS_Tarot_20_Judgement.jpg",
+  "RWS_Tarot_21_World.jpg"
+];
+
 /* Arcanos mayores y su mensaje del día */
 const ARCANOS = [
   ["0","El Loco","Un nuevo comienzo te está esperando. Animate a dar el primer paso aunque no tengas todo resuelto: la confianza abre el camino."],
@@ -616,13 +631,11 @@ $("#signs").innerHTML = SIGNOS.map(([n,s]) => `<button class="sign" data-sign="$
 $("#deck").innerHTML = Array.from({length:7},(_,i)=>`<button class="back" data-card="${i}" aria-label="Carta ${i+1}">${BACK}</button>`).join("");
 $("#flipBack").innerHTML = BACK;
 
-function hash(str){ let h=0; for(const c of str) h=(h*31+c.charCodeAt(0))>>>0; return h; }
-let extra = 0;
-function draw(i){
-  const today = new Date().toISOString().slice(0,10);
-  const k = hash(today + signo + i + "-" + extra) % ARCANOS.length;
+function draw(){
+  const k = Math.floor(Math.random() * ARCANOS.length);
   const [rn,nm,tx] = ARCANOS[k];
-  $("#face").innerHTML = `<div class="rn">${rn}</div>${FACE_ART}<div class="nm">${nm}</div>`;
+  const imageUrl = `https://commons.wikimedia.org/wiki/Special:FilePath/${IMAGENES_ARCANOS[k]}?width=500`;
+  $("#face").innerHTML = `<img class="card-image" src="${imageUrl}" alt="${nm}, carta Rider-Waite" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="fallback" hidden><div class="rn">${rn}</div>${FACE_ART}<div class="nm">${nm}</div></div>`;
   $("#rFor").textContent = signo ? `Tu carta del día · ${signo}` : "Tu carta del día";
   $("#rName").textContent = nm;
   $("#rText").textContent = tx;
@@ -632,8 +645,8 @@ function draw(i){
   setTimeout(()=>f.classList.add("go"), 350);
   r.scrollIntoView({behavior:"smooth", block:"center"});
 }
-$("#draw").onclick = () => draw(Math.floor(Math.random()*7));
-$("#again").onclick = () => { extra++; draw(Math.floor(Math.random()*7)); };
+$("#draw").onclick = () => draw();
+$("#again").onclick = () => draw();
 
 /* --- Quiénes somos --- */
 $("#portraits").innerHTML = GUIAS.map(g => `<a class="pt" href="${g.b==="Ari Hilton"?"#biblioteca":"#servicios"}" data-go="${g.b==="Ari Hilton"?"":g.b}">
